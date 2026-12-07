@@ -1,4 +1,6 @@
 # Ex3---Hurdle-Game-2D
+# Name : ABHINAV GURU R
+# Register Number : 212225040009
 
 ## AIM:
 To develop a 2D game using C# program in Unity.
